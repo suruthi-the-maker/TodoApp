@@ -1,20 +1,19 @@
-
-                        title TEXT NOT NULL,
-                        description TEXT DEFAULT '',
-                        category_id INTEGER,
-                        status TEXT NOT NULL DEFAULT 'Pending'
-                            CHECK (status IN ('Pending', 'Completed')),
-                        created_at TEXT NOT NULL,
-                        FOREIGN KEY (category_id)
-                            REFERENCES categories(category_id)
-                            ON DELETE SET NULL
-                    )PYtablesqlite_sequencesqlite_sequence
-                    CREATE TABLE sqlite_sequence(name,seq){tablecategoriescategories}
-                    CREATE TABLE categories (
-                        category_id INTEGER PRIMARY KEY AUTOINCREMENT,
-                        name TEXT NOT NULL UNIQUE COLLATE NOCASE
-                    )indexsqlite_autoindex_categories_1categories
+ title TEXT NOT NULL,
+ description TEXT DEFAULT '',
+ category_id INTEGER,
+ status TEXT NOT NULL DEFAULT 'Pending'
+    CHECK (status IN ('Pending', 'Completed')),
+ created_at TEXT NOT NULL,
+ FOREIGN KEY (category_id)
+   REFERENCES categories(category_id)
+   ON DELETE SET NULL
+)PYtablesqlite_sequencesqlite_sequence
+CREATE TABLE sqlite_sequence(name,seq){tablecategoriescategories}
+CREATE TABLE categories (
+     category_id INTEGER PRIMARY KEY AUTOINCREMENT,
+     name TEXT NOT NULL UNIQUE COLLATE NOCASE
+     )indexsqlite_autoindex_categories_1categories                       
 College
 College
 tasks
-	categories
+categories
