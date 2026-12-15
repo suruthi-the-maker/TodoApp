@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskFlow | Todo Manager</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="layout">
+<aside><div class="brand"><b>✓</b> TaskFlow</div><p class="label">WORKSPACE</p>
+<button class="nav active" id="allNav">▦ &nbsp; All tasks <span id="allCount">0</span></button>
+<button class="nav" id="pendingNav">◷ &nbsp; Pending</button><button class="nav" id="completedNav">✓ &nbsp; Completed</button>
+<div class="cathead"><p class="label">CATEGORIES</p><button id="addCat">+</button></div><div id="cats"></div>
+<div class="profile"><b>S</b><div>My workspace<small>Personal task manager</small></div></div></aside>
+<main><header><div><p class="label">YOUR WORKSPACE</p><h1>Good things get done.</h1><p class="muted">A little progress each day adds up.</p></div><button class="primary" id="newTask">＋ New task</button></header>
+<section class="stats"><article><small>Total tasks</small><strong id="total">0</strong></article><article><small>Pending</small><strong id="pending">0</strong></article><article><small>Completed</small><strong id="completed">0</strong></article><article><small>Categories</small><strong id="categoryCount">0</strong></article></section>
+<section><div class="listhead"><div><p class="label">STAY ON TRACK</p><h2 id="heading">All tasks</h2></div>
+<div class="filters"><input id="search" placeholder="Search tasks..."><select id="filter"><option value="all">All categories</option></select></div></div>
+<div id="tasks"></div></section><footer>TaskFlow · Simple tasks, steady progress.</footer></main></div>
+<dialog id="taskDialog"><form id="taskForm"><div class="modalhead"><h2 id="formTitle">Create a task</h2><button type="button" class="x" data-close="taskDialog">×</button></div>
+<input type="hidden" id="taskId"><label>Task title<input id="title" required placeholder="e.g. Finish Python assignment"></label>
+<label>Description<textarea id="description" rows="3" placeholder="Add a few details..."></textarea></label>
+<label>Category<select id="taskCategory"><option value="">Uncategorized</option></select></label>
+<div class="actions"><button type="button" class="secondary" data-close="taskDialog">Cancel</button><button class="primary">Save task</button></div></form></dialog>
+<dialog id="catDialog"><form id="catForm"><div class="modalhead"><h2>New category</h2><button type="button" class="x" data-close="catDialog">×</button></div>
+<label>Category name<input id="catName" required placeholder="e.g. College"></label><div class="actions"><button type="button" class="secondary" data-close="catDialog">Cancel</button><button class="primary">Add category</button></div></form></dialog>
+<div id="toast"></div><script src="/static/app.js"></script></body></html>
